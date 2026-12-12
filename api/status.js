@@ -20,12 +20,12 @@ const REDIS_URL   = process.env.UPSTASH_REDIS_REST_KV_REST_API_URL
   || process.env.UPSTASH_REDIS_REST_URL
   || process.env.KV_REST_API_URL
   || process.env.REDIS_URL
-  || 'https://major-dane-201951.upstash.io';
+  || 'https://striking-hookworm-206060.upstash.io';
 const REDIS_TOKEN = process.env.UPSTASH_REDIS_REST_KV_REST_API_TOKEN
   || process.env.UPSTASH_REDIS_REST_TOKEN
   || process.env.KV_REST_API_TOKEN
   || process.env.REDIS_TOKEN
-  || 'gQAAAAAAAxTfAAIgcDFjZTMzN2I4YjNjYWI0MTljODNlOTFiNGY2NTEzNTBhZA';
+  || 'gQAAAAAAAyTsAAIgcDJiMzdkNmU5Zjg0Y2Q0ZTI3OTRmODhlN2FhZTMwODc0Yw';
 const UPDATE_SECRET = process.env.STATUS_UPDATE_SECRET;
 
 const ALLOWED_STATUSES = ['RECEIVED','PAID','PROCESSING','IN_TRANSIT','DELIVERED','CANCELLED'];
