@@ -378,7 +378,7 @@ module.exports = async function handler(req, res) {
         customer_name: (req.query.name || 'Customer').trim(),
         customer_email: (req.query.to || req.query.email || '').trim(),
         customer_phone: '',
-        product_id: 'dm-nx2zmhn8w7',
+        product_id: 'dm-q8fyh4tzom',
         product_name: 'EcoFlow RIVER Pro 720Wh Portable Power Station - SA Plug Points',
         product_price: 899,
         currency: 'ZAR',
